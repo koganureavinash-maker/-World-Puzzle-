@@ -1,6 +1,8 @@
 {
+  "id": "/-World-Puzzle-/",
   "name": "WORLD PUZZLE",
   "short_name": "WorldPuzzle",
+  "description": "Play Number Sliding, Jigsaw Tiles, and Block Puzzle across 500 levels.",
   "start_url": "/-World-Puzzle-/",
   "scope": "/-World-Puzzle-/",
   "display": "standalone",
@@ -10,9 +12,15 @@
   "icons": [
     {
       "src": "icon.png",
-      "sizes": "512x512",
+      "sizes": "1024x1024",
       "type": "image/png",
-      "purpose": "any maskable"
+      "purpose": "any"
+    },
+    {
+      "src": "icon.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "maskable"
     }
   ]
 }
